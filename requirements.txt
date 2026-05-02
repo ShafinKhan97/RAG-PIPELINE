@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+chromadb
+pypdf
+tiktoken
+python-dotenv
+sentence-transformers
+pymongo
+bcrypt
